@@ -1,0 +1,23 @@
+{
+  "fecha_entrenamiento": "2026-06-09",
+  "tiendas": [
+    "CA_1",
+    "CA_2",
+    "CA_3"
+  ],
+  "features": [
+    "event_name_1",
+    "sales_lag_28",
+    "sales_roll_mean_7_lag28",
+    "dept_sales_lag_28",
+    "sell_price",
+    "price_change_ratio",
+    "wday",
+    "is_weekend"
+  ],
+  "horizonte_dias": 28,
+  "mae_test": 1.2887,
+  "rmse_test": 2.4371,
+  "algoritmo": "LGBMRegressor",
+  "version_sklearn": "1.3+"
+}

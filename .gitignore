@@ -1,0 +1,13 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+Codigo_completo_M5_Forecasting.py
+Data/
+Proyecto-M5-Forecasting.ipynb
